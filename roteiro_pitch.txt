@@ -1,0 +1,11 @@
+ROTEIRO DO VÍDEO PITCH - APROXIMADAMENTE 1 MINUTO
+
+Olá, meu nome é Arthur Alencar e este é o projeto Mission Control Orion X.
+
+A proposta do sistema é simular uma plataforma web de monitoramento de uma missão espacial experimental. A aplicação permite acompanhar dados operacionais da missão, como temperatura, nível de energia, comunicação, sensores e status da nave.
+
+O projeto foi desenvolvido utilizando HTML, CSS e JavaScript. No HTML, foi aplicada uma estrutura semântica com header, main, section, article, aside e footer. No CSS, foram utilizados recursos como cores, bordas, espaçamentos, Flexbox e Media Queries para deixar a interface responsiva.
+
+No JavaScript, foram criadas interações com o usuário. O botão de alterar tema muda a aparência da página, e o botão de atualizar status modifica dinamicamente os dados simulados da missão. Também foi desenvolvido um formulário de cadastro, onde o usuário informa dados relacionados à operação.
+
+Com isso, o projeto entrega uma interface moderna, organizada e funcional, conectando tecnologia web ao contexto da indústria espacial.

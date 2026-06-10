@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mission Control - Orion X</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="topo">
+    <div class="container header-area">
+      <div>
+        <h1>Mission Control Orion X</h1>
+        <p>Monitoramento inteligente de missão espacial experimental</p>
+      </div>
+      <button id="btn-tema">Alterar Tema</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <article>
+        <h2>Missão Orion X</h2>
+        <p>
+          A plataforma Mission Control Orion X foi desenvolvida para acompanhar uma missão espacial
+          experimental fictícia, exibindo dados simulados de operação, sensores, comunicação e energia.
+        </p>
+      </article>
+
+      <aside class="status-card">
+        <h3>Status Atual</h3>
+        <p id="status-missao">Operacional</p>
+        <button id="btn-status">Atualizar Status</button>
+      </aside>
+    </section>
+
+    <section class="dashboard">
+      <h2>Dashboard da Missão</h2>
+
+      <div class="cards">
+        <article class="card">
+          <h3>Temperatura</h3>
+          <p><span id="temperatura">24</span>°C</p>
+        </article>
+
+        <article class="card">
+          <h3>Energia</h3>
+          <p><span id="energia">87</span>%</p>
+        </article>
+
+        <article class="card">
+          <h3>Comunicação</h3>
+          <p id="comunicacao">Online</p>
+        </article>
+
+        <article class="card">
+          <h3>Sensores</h3>
+          <p id="sensores">Ativos</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="formulario">
+      <h2>Cadastro de Dados da Missão</h2>
+
+      <form id="form-missao">
+        <label for="nome">Nome do operador</label>
+        <input type="text" id="nome" placeholder="Digite seu nome" required>
+
+        <label for="nave">Tipo de nave</label>
+        <select id="nave" required>
+          <option value="">Selecione</option>
+          <option value="Sonda Experimental">Sonda Experimental</option>
+          <option value="Satélite de Pesquisa">Satélite de Pesquisa</option>
+          <option value="Módulo Orbital">Módulo Orbital</option>
+        </select>
+
+        <label for="observacoes">Observações da missão</label>
+        <textarea id="observacoes" rows="4" placeholder="Digite uma observação operacional"></textarea>
+
+        <button type="submit">Registrar Informação</button>
+      </form>
+
+      <div id="resultado-form"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Global Solution 2026.1 - Application Development</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

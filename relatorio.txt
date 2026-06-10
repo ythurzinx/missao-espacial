@@ -1,0 +1,27 @@
+INTRODUÇÃO
+
+O projeto Mission Control Orion X consiste em uma plataforma web desenvolvida para o monitoramento inteligente de uma missão espacial experimental fictícia. A aplicação apresenta uma interface moderna, organizada e interativa, permitindo que o usuário acompanhe informações simuladas da missão em tempo real.
+
+JUSTIFICATIVA
+
+A indústria espacial está cada vez mais conectada ao avanço tecnológico e ao desenvolvimento de soluções digitais. Sistemas de monitoramento são essenciais para acompanhar dados operacionais, analisar informações e apoiar decisões durante uma missão. Por isso, a criação de uma plataforma web voltada ao controle de uma missão espacial permite aplicar conceitos de desenvolvimento web em um contexto inovador e atual.
+
+OBJETIVOS
+
+O objetivo principal do projeto é desenvolver uma aplicação web responsiva e interativa para simular o acompanhamento de uma missão espacial. Como objetivos específicos, o sistema busca exibir dados fictícios da missão, permitir o cadastro de informações operacionais, aplicar HTML semântico, utilizar CSS com Flexbox e responsividade, além de implementar interações com JavaScript por meio da manipulação do DOM.
+
+DESENVOLVIMENTO
+
+A aplicação foi estruturada utilizando HTML semântico, com header, main, section, article, aside e footer. A interface foi organizada em áreas principais, incluindo uma apresentação da missão, um painel de status, uma dashboard com dados simulados e um formulário de cadastro.
+
+Na estilização, foi utilizado CSS para definição de cores, espaçamentos, bordas, organização visual, classes, IDs e aplicação do box model. A organização dos elementos foi feita com Flexbox, garantindo melhor distribuição dos cards e adaptação em diferentes tamanhos de tela. Também foram aplicadas Media Queries para tornar o layout responsivo em dispositivos móveis.
+
+A dashboard apresenta dados fictícios relacionados à missão espacial, como temperatura, nível de energia, comunicação, sensores e status operacional. Esses dados simulam informações que poderiam ser acompanhadas em uma missão real.
+
+O formulário permite o cadastro de informações da missão, contendo input, label, select, textarea e botão de envio. Ao enviar o formulário, o JavaScript captura os dados digitados e exibe uma mensagem dinâmica na tela.
+
+Também foram implementadas funcionalidades interativas em JavaScript. O botão de alteração de tema modifica visualmente a interface, enquanto o botão de atualização de status altera dinamicamente informações da dashboard, como temperatura, energia, comunicação e sensores.
+
+CONCLUSÃO
+
+O projeto atende à proposta da Global Solution ao apresentar uma solução web criativa, contextualizada com a indústria espacial e desenvolvida com os conceitos trabalhados na disciplina. A aplicação demonstra o uso de HTML, CSS e JavaScript de forma organizada, responsiva e interativa.
